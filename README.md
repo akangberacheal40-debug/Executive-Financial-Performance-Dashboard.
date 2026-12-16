@@ -39,3 +39,8 @@ Author
 Akangbe Pelumi Racheal
 
 Digital Skillup Africa – Financial Analytics Project.
+
+Dashboard Preview
+Executive Financial Performance Dashboard
+
+Financial Analysis
